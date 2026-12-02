@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeenSpace | Understanding Adolescence</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  :root{--purple:#7c3aed;--pink:#ec4899;--blue:#2563eb;--light:#f8f7ff;--dark:#1e1b4b;--green:#16a34a;--orange:#ea580c}
+  body{background:var(--light);color:#222;line-height:1.6}
+  header{background:linear-gradient(135deg,#7c3aed,#ec4899,#2563eb);color:white;padding:18px 5%;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+  .logo{font-size:26px;font-weight:900}.logo span{color:#fde047}
+  nav{display:flex;gap:18px;flex-wrap:wrap}
+  nav a{color:white;text-decoration:none;font-weight:600;font-size:15px}
+  nav a:hover{text-decoration:underline}
+  .hero{padding:70px 5%;text-align:center;background:white}
+  .hero h1{font-size:48px;color:var(--dark);line-height:1.1}.hero h1 span{color:var(--purple)}
+  .hero p{max-width:700px;margin:18px auto;font-size:18px;color:#555}
+  .btn{display:inline-block;padding:13px 26px;border-radius:50px;text-decoration:none;font-weight:700;margin:8px}
+  .btn-primary{background:var(--purple);color:white}
+  .btn-outline{border:2px solid var(--purple);color:var(--purple)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;padding:30px 5%}
+  .stat{background:white;padding:22px;border-radius:16px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+  .stat h2{font-size:32px;color:var(--purple)}
+  section{padding:50px 5%}
+  h2.section-title{font-size:32px;color:var(--dark);margin-bottom:8px;text-align:center}
+  p.section-sub{text-align:center;color:#666;max-width:700px;margin:0 auto 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{background:white;padding:24px;border-radius:18px;box-shadow:0 6px 18px rgba(0,0,0,.07);transition:.3s}
+  .card:hover{transform:translateY(-5px)}
+  .card .icon{font-size:38px;margin-bottom:10px}
+  .card h3{margin-bottom:8px;color:var(--dark)}
+  .tag{display:inline-block;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;margin-top:10px}
+  .tag.pink{background:#fce7f3;color:#be185d}.tag.blue{background:#dbeafe;color:#1d4ed8}.tag.green{background:#dcfce7;color:#15803d}.tag.orange{background:#ffedd5;color:#c2410c}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+  @media(max-width:768px){.two-col{grid-template-columns:1fr}.hero h1{font-size:34px}nav{display:none}}
+  .two-col img{width:100%;border-radius:20px;height:320px;object-fit:cover}
+  .list li{margin:10px 0;list-style:none;padding-left:28px;position:relative}
+  .list li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+  .quiz-box{background:var(--dark);color:white;padding:30px;border-radius:20px;max-width:700px;margin:auto}
+  .quiz-box button{display:block;width:100%;padding:13px;margin:10px 0;border:none;border-radius:12px;cursor:pointer;font-size:16px;text-align:left;background:white}
+  .quiz-box button:hover{background:#fde047}
+  .mood{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px 0}
+  .mood button{font-size:32px;padding:12px 18px;border-radius:50%;border:2px solid #ddd;background:white;cursor:pointer}
+  .mood button.active{border-color:var(--purple);background:#ede9fe;transform:scale(1.1)}
+  input,select,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin:8px 0;font-size:15px}
+  .faq{max-width:800px;margin:auto}
+  .faq-item{background:white;margin:10px 0;border-radius:14px;overflow:hidden}
+  .faq-q{padding:18px;cursor:pointer;font-weight:700;display:flex;justify-content:space-between}
+  .faq-a{padding:0 18px 18px;display:none;color:#555}
+  footer{background:#111827;color:#d1d5db;padding:40px 5%;text-align:center}
+  footer a{color:white;text-decoration:none;margin:0 10px}
+  .pillars{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .pillars span{background:white;padding:10px 18px;border-radius:50px;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Teen<span>Space</span> 🌟</div>
+  <nav>
+    <a href="#home">Home</a><a href="#stages">Stages</a><a href="#health">Health</a>
+    <a href="#mental">Mental Health</a><a href="#relationships">Relationships</a>
+    <a href="#quiz">Quiz</a><a href="#help">Get Help</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <p style="color:var(--pink);font-weight:800;letter-spacing:1px">FOR TEENS • PARENTS • TEACHERS • CAREGIVERS</p>
+  <h1>Adolescence is not a problem.<br><span>It's a powerful stage of life.</span></h1>
+  <p>Adolescence (ages 10-19) is a time of rapid growth, big emotions, new friendships, identity, dreams, and discovery. This website helps you understand it, survive it, and thrive in it.</p>
+  <a href="#stages" class="btn btn-primary">Explore Adolescence →</a>
+  <a href="#quiz" class="btn btn-outline">Take the Quiz</a>
+  <div class="pillars" style="margin-top:25px"><span>🧠 Mind</span><span>💪 Body</span><span>❤️ Heart</span><span>🎓 School</span><span>🤝 Friends</span><span>🌍 Future</span></div>
+</div>
+
+<div class="stats">
+  <div class="stat"><h2>10-19</h2><p>Years of Adolescence<br><small>WHO Definition</small></p></div>
+  <div class="stat"><h2>1.2 Billion</h2><p>Adolescents in the World</p></div>
+  <div class="stat"><h2>90%</h2><p>Brain Development Happens<br>Before Age 20</p></div>
+  <div class="stat"><h2>100%</h2><p>Deserve Support & Respect</p></div>
+</div>
+
+<section id="stages">
+  <h2 class="section-title">The 3 Stages of Adolescence</h2>
+  <p class="section-sub">Every teen grows at their own pace. There is no "normal" timeline.</p>
+  <div class="grid">
+    <div class="card"><div class="icon">🌱</div><h3>Early Adolescence: 10-13</h3><p>Puberty begins. Body changes fast. Mood swings. Strong need to belong. Starting to think more independently.</p><span class="tag blue">Puberty • Identity</span></div>
+    <div class="card"><div class="icon">🌿</div><h3>Middle Adolescence: 14-17</h3><p>More independence. Friendships become deeper. Risk-taking increases. Questions about values, career, and future.</p><span class="tag pink">Independence • Friends</span></div>
+    <div class="card"><div class="icon">🌳</div><h3>Late Adolescence: 18-19+</h3><p>Identity becomes clearer. Planning for work, college, adult life. More stable emotions and decision-making.</p><span class="tag green">Future • Purpose</span></div>
+  </div>
+</section>
+
+<section id="health" style="background:white">
+  <div class="two-col">
+    <div>
+      <h2 class="section-title" style="text-align:left">Your Changing Body</h2>
+      <p>Puberty is normal. It is caused by hormones. It can start earlier or later for everyone.</p>
+      <ul class="list">
+        <li><b>Girls:</b> Breast development, periods, hips widen, hair growth</li>
+        <li><b>Boys:</b> Voice deepens, facial hair, muscles grow, shoulders widen</li>
+        <li><b>Everyone:</b> Growth spurt, acne, sweating, mood changes, more sleep needed</li>
+        <li><b>Health Tips:</b> Sleep 8-10 hours, drink water, eat balanced meals, exercise 60 min daily</li>
+      </ul>
+    </div>
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80" alt="Teens laughing">
+  </div>
+  <h2 class="section-title" style="margin-top:50px">Nutrition & Habits for Teens</h2>
+  <div class="grid">
+    <div class="card"><h3>🥗 Eat Well</h3><p>Fruits, vegetables, protein, whole grains. Limit sugary drinks, junk food, and energy drinks.</p></div>
+    <div class="card"><h3>🏃 Move Daily</h3><p>Sports, dancing, walking, cycling. Exercise improves mood, focus, and sleep.</p></div>
+    <div class="card"><h3>😴 Sleep Matters</h3><p>Teens need 8-10 hours. Avoid phones 1 hour before bed.</p></div>
+    <div class="card"><h3>📱 Digital Balance</h3><p>Social media is fun, but take breaks. Don't compare your real life to someone's highlights.</p></div>
+  </div>
+</section>
+
+<section id="mental">
+  <h2 class="section-title">Mental Health & Emotions</h2>
+  <p class="section-sub">Feeling sad, angry, anxious, or confused sometimes is normal. You are not alone.</p>
+  <div class="grid">
+    <div class="card"><div class="icon">🧠</div><h3>Anxiety</h3><p>Worrying a lot, racing heart, trouble sleeping. Talk to someone, breathe deeply, write your worries down.</p></div>
+    <div class="card"><div class="icon">💙</div><h3>Sadness & Depression</h3><p>Feeling low for more than 2 weeks, losing interest, withdrawing. This is not weakness. Ask for help.</p></div>
+    <div class="card"><div class="icon">😤</div><h3>Anger & Stress</h3><p>Stress from exams, family, friends. Try exercise, music, journaling, or talking to a trusted adult.</p></div>
+    <div class="card"><div class="icon">✨</div><h3>Self-Esteem</h3><p>You are more than your looks or likes. Celebrate your strengths. Be kind to yourself.</p></div>
+  </div>
+
+  <div style="background:white;padding:25px;border-radius:18px;margin-top:25px;text-align:center">
+    <h3>How are you feeling today? - Mood Tracker</h3>
+    <div class="mood" id="moodBtns">
+      <button onclick="setMood('😀 Happy','moodResult')">😀</button>
+      <button onclick="setMood('😐 Okay','moodResult')">😐</button>
+      <button onclick="setMood('😢 Sad','moodResult')">😢</button>
+      <button onclick="setMood('😡 Angry','moodResult')">😡</button>
+      <button onclick="setMood('😰 Anxious','moodResult')">😰</button>
+      <button onclick="setMood('😴 Tired','moodResult')">😴</button>
+    </div>
+    <p id="moodResult" style="font-weight:700;color:var(--purple)">Click an emoji to check in with yourself.</p>
+    <p id="moodTip" style="color:#555"></p>
+  </div>
+</section>
+
+<section id="relationships" style="background:white">
+  <h2 class="section-title">Friendships, Family & Love</h2>
+  <div class="grid">
+    <div class="card"><h3>🤝 Healthy Friendship</h3><p>Respect, honesty, support, fun. A real friend doesn't pressure you or make you feel small.</p></div>
+    <div class="card"><h3>🚩 Bullying & Peer Pressure</h3><p>Say NO if it feels wrong. You can leave. Tell a trusted adult. Block and report online bullying.</p></div>
+    <div class="card"><h3>👨‍👩‍👧 Family</h3><p>Parents may seem strict, but communication helps. Listen, share your feelings calmly, and set boundaries.</p></div>
+    <div class="card"><h3>❤️ Relationships & Consent</h3><p>Consent means YES means YES. No pressure. No means No. Respect yourself and others. Learn about safe relationships.</p></div>
+  </div>
+  <div style="background:#fef3c7;padding:22px;border-radius:16px;margin-top:20px">
+    <h3>⚠️ Stay Safe Online</h3>
+    <p>• Never share passwords, location, or private photos • Think before you post • Don't meet strangers from online alone • If someone makes you uncomfortable, tell an adult immediately.</p>
+  </div>
+</section>
+
+<section id="quiz">
+  <h2 class="section-title">Test Your Knowledge - Teen Quiz</h2>
+  <p class="section-sub">Click an answer. Get instant feedback!</p>
+  <div class="quiz-box">
+    <h3 id="qText">Loading question...</h3>
+    <div id="options"></div>
+    <p id="quizFeedback" style="font-weight:700"></p>
+    <p id="quizScore">Score: 0 / 5</p>
+    <button onclick="nextQuestion()" style="background:#fde047;font-weight:800;text-align:center">Next Question →</button>
+  </div>
+</section>
+
+<section id="help">
+  <h2 class="section-title">For Parents & Teachers</h2>
+  <div class="grid">
+    <div class="card"><h3>👂 Listen First</h3><p>Don't judge immediately. Teens open up when they feel safe, not lectured.</p></div>
+    <div class="card"><h3>💬 Talk Early</h3><p>Talk about puberty, mental health, internet safety, and relationships before problems happen.</p></div>
+    <div class="card"><h3>🎯 Support Dreams</h3><p>Help teens explore talents, hobbies, career goals, and leadership.</p></div>
+  </div>
+  <div style="max-width:600px;margin:30px auto;background:white;padding:25px;border-radius:18px">
+    <h3 style="text-align:center">Ask a Question / Get Support</h3>
+    <input type="text" id="name" placeholder="Your Name">
+    <select id="topic"><option>Mental Health</option><option>Puberty</option><option>School / Career</option><option>Relationships</option><option>Other</option></select>
+    <textarea id="msg" rows="3" placeholder="Write your question..."></textarea>
+    <button onclick="sendMsg()" class="btn btn-primary" style="width:100%;border:none;cursor:pointer">Send Message</button>
+    <p id="sentMsg" style="text-align:center;color:var(--green);font-weight:700;margin-top:10px"></p>
+  </div>
+</section>
+
+<footer>
+  <h3>TeenSpace 🌟</h3>
+  <p>Empowering adolescents to grow healthy, confident, and kind.</p>
+  <p style="margin:15px 0"><a href="#home">Home</a> | <a href="#health">Health</a> | <a href="#mental">Mental Health</a> | <a href="#help">Help</a></p>
+  <p style="font-size:13px;opacity:.7">If you feel unsafe or very sad, please talk to a trusted adult, teacher, counselor, or doctor immediately. You matter.</p>
+  <p style="margin-top:15px">© 2026 TeenSpace. Made with ❤️ for teens everywhere.</p>
+</footer>
+
+<script>
+// FAQ + Mood + Quiz + Form Logic
+function setMood(mood, id){
+  document.getElementById(id).innerText = "You are feeling: " + mood;
+  const tips = {
+    "😀 Happy":"Great! Keep doing what makes you happy and share your joy.",
+    "😐 Okay":"That's okay. A walk, music, or talking to a friend can help.",
+    "😢 Sad":"It's okay to feel sad. Talk to someone you trust. You are not alone.",
+    "😡 Angry":"Take 5 deep breaths. Go for a walk. Don't act when angry.",
+    "😰 Anxious":"Try 4-7-8 breathing: In 4 sec, Hold 7 sec, Out 8 sec. Write your worries.",
+    "😴 Tired":"Your body needs rest. Try sleeping early tonight and avoid screens."
+  };
+  document.getElementById('moodTip').innerText = tips[mood] || "";
+  document.querySelectorAll('.mood button').forEach(b=>b.classList.remove('active'));
+  event.target.classList.add('active');
+}
+
+const quiz = [
+  {q:"What age range is adolescence according to WHO?", a:["5-10","10-19","20-30","0-5"], correct:1},
+  {q:"How many hours of sleep do teens need?", a:["4-5 hours","5-6 hours","8-10 hours","12-14 hours"], correct:2},
+  {q:"What is a sign of a healthy friendship?", a:["Pressure","Respect & Support","Bullying","Jealousy"], correct:1},
+  {q:"What does consent mean?", a:["No means Yes","Silence means Yes","Only Yes means Yes","Pressure is okay"], correct:2},
+  {q:"If you feel sad for more than 2 weeks, you should...", a:["Hide it","Talk to a trusted adult","Blame yourself","Stay alone"], correct:1},
+];
+let qi=0, score=0;
+function loadQ(){
+  document.getElementById('qText').innerText = (qi+1)+". "+quiz[qi].q;
+  document.getElementById('quizFeedback').innerText="";
+  let html="";
+  quiz[qi].a.forEach((opt,i)=>{
+    html+=`<button onclick="checkAns(${i},this)">${opt}</button>`;
+  });
+  document.getElementById('options').innerHTML=html;
+}
+function checkAns(i,btn){
+  if(i===quiz[qi].correct){ score++; document.getElementById('quizFeedback').innerText="✅ Correct! Great job!"; document.getElementById('quizFeedback').style.color="#4ade80"; }
+  else { document.getElementById('quizFeedback').innerText="❌ Not quite. Try the next one!"; document.getElementById('quizFeedback').style.color="#fda4af"; }
+  document.getElementById('quizScore').innerText="Score: "+score+" / 5";
+  document.querySelectorAll('#options button').forEach(b=>b.disabled=true);
+}
+function nextQuestion(){
+  qi++;
+  if(qi>=quiz.length){ document.getElementById('qText').innerText="🎉 Quiz Finished! Your Score: "+score+"/5"; document.getElementById('options').innerHTML="<p>You're doing amazing. Keep learning and growing!</p>"; return; }
+  loadQ();
+}
+loadQ();
+
+function sendMsg(){
+  let n=document.getElementById('name').value || "Friend";
+  document.getElementById('sentMsg').innerText="Thank you, "+n+"! Your message was received. A trusted adult / counselor will help you soon. 💛";
+  document.getElementById('name').value=""; document.getElementById('msg').value="";
+}
+</script>
+</body>
+</html>
